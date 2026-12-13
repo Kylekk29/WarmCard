@@ -84,3 +84,11 @@ POST /api/kyle-card
 ## Deployment
 
 The app is designed to run on Linux servers. Logs are stored at `/home/xmascard/logs/`.
+
+## Security
+
+Keep `AI_API_KEY` and `ADMIN_KEY` in a local `.env` file or your deployment secret store. Never commit real credentials. Use unique, high-entropy values for production.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
