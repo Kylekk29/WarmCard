@@ -84,3 +84,11 @@ POST /api/kyle-card
 ## 部署
 
 应用设计为在 Linux 服务器上运行，日志保存在 `/home/xmascard/logs/`。
+
+## 安全
+
+請將 `AI_API_KEY` 和 `ADMIN_KEY` 保存在本機 `.env` 或部署平台的 Secret 管理功能中，切勿把真實憑證提交到 Git。正式部署時請使用獨立且高強度的密鑰。
+
+## 授權
+
+MIT License，詳見 [LICENSE](LICENSE)。
